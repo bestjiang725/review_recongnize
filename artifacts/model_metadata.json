@@ -1,0 +1,16 @@
+{
+  "model_version": "1.0.0",
+  "negative_label": 0,
+  "lower_threshold": 0.35,
+  "upper_threshold": 0.65,
+  "preprocessing": "strip_unicode_whitespace",
+  "data_sha256": "b8b5c11c00b51578d35937fca56e03a126b45381f1ea4b22893237cb377a26fe",
+  "random_seed": 42,
+  "dependencies": {
+    "scikit-learn": "1.7.2",
+    "numpy": "2.3.3",
+    "scipy": "1.16.3",
+    "joblib": "1.5.2",
+    "threadpoolctl": "3.6.0"
+  }
+}
